@@ -6,4 +6,4 @@ feel free to interact im actually really social i think (it depends)
 
 if u want any more info just ask vrp idk 😞😞
 
-also i like mangoes.bye.
+i like foxes and cats and also i like mangoes.bye.=j
