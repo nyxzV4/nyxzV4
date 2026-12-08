@@ -1,1 +1,8 @@
-hi im foziel and im like in a lot of fandoms or something probably shit like let him go/after him, madoka magica, omori, alnst etc yeah i like mangoes and watermelons idk what else to put here so uh feel free to like talk to me about anything yeah
+hi, im foziel/foz
+im an artist from spain and im in many fandoms :)
+(such as Let Him Go (Roblox) Madoka Magica, OMORI, FNAF, etc...)
+i like foxes
+im a taurus (apr 23), and im also a big mitski fan 🤯uh
+yeah.
+that's pretty much it
+bmf
