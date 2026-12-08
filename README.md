@@ -5,4 +5,5 @@ i like foxes
 im a taurus (apr 23), and im also a big mitski fan 🤯uh
 yeah.
 that's pretty much it
+oh andmy fav colors are orange, red and purple
 bmf
